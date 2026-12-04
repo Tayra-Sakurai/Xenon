@@ -46,7 +46,7 @@ namespace Xenon
                     case "home":
                         NavFrame.Navigate(typeof(HomePage));
                         break;
-                    case "about":
+                    case "data":
                         NavFrame.Navigate(typeof(AboutPage));
                         break;
                     default:
