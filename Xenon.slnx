@@ -9,4 +9,11 @@
     <File Path=".editorconfig" />
     <File Path="nuget.config" />
   </Folder>
+  <Project Path="Krypton/Krypton.csproj" Id="526fa077-93ff-4554-a76d-deda7adce093" />
+  <Project Path="Xenon/Xenon.csproj" Id="ce559e55-c008-4039-8d94-e5e15fa3e8bb">
+    <Platform Solution="*|ARM64" Project="ARM64" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+    <Deploy />
+  </Project>
 </Solution>

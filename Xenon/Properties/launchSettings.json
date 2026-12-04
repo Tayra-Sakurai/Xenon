@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Xenon (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Xenon (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
